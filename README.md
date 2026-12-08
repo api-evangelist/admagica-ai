@@ -114,7 +114,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.4** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 20.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -154,6 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
